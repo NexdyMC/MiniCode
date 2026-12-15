@@ -1,4 +1,4 @@
-# Web Code Editor
+# Mini Code
 
 Web-based code ringan yang berjalan hanya dari **satu file `index.html`**. Dibuat untuk menempelkan (copy-paste) kode HTML, CSS, dan JavaScript — misalnya hasil dari AI — dan langsung melihat outputnya di browser tanpa perlu membuka VS Code atau menjalankan server lokal.
 
@@ -8,20 +8,18 @@ Terinspirasi dari CodePen / VS Code, tapi tanpa instalasi apa pun.
 
 ## ✨ Fitur
 
-Fitur,Keterangan
-🖥️ Editor kode,Menggunakan Monaco Editor (engine yang sama dengan VS Code)
-🎨 Syntax highlighting,Tema kustom bergaya GitHub Light & Dark
-💡 Autocomplete / IntelliSense,Muncul otomatis saat mengetik
-⚡ Emmet / Auto-tag,Ketik div.box>ul>li*3 + Tab → langsung jadi struktur HTML lengkap
-🔀 3 Tab (HTML/CSS/JS),Tiap bahasa punya area kode sendiri
-▶️ Live Preview,"Output dirender di <iframe>, real-time (auto-run) atau manual (tombol Run)"
-↔️ Splitter resizable,Batas antara panel editor & preview bisa digeser (mouse & touch)
-🪟 Draggable Floating Navbar,Menu kontrol melayang yang posisinya bisa digeser bebas (drag & drop) di area layar
-📁 Upload file,Upload atau drag & drop file .html / .css / .js dari laptop
-💾 Save otomatis,"Kode tersimpan ke localStorage, aman dari refresh/tutup tab"
-⬇️ Download per file,"Unduh index.html, style.css, atau script.js secara terpisah"
-⚙️ Pengaturan,Ganti tema (Light/Dark) dan ukuran tab (2/4/8 spasi) lewat menu
-📱 Responsif,Layout otomatis menjadi atas/bawah di layar kecil
+- 🖥️ Editor kode,Menggunakan Monaco Editor (engine yang sama dengan VS Code)
+- 🎨 Syntax highlighting,Tema kustom bergaya GitHub Light & Dark
+- 💡 Autocomplete / IntelliSense,Muncul otomatis saat mengetik
+- ⚡ Emmet / Auto-tag,Ketik div.box>ul>li*3 + Tab → langsung jadi struktur HTML lengkap
+- 🔀 3 Tab (HTML/CSS/JS),Tiap bahasa punya area kode sendiri
+- ▶️ Live Preview,"Output dirender di <iframe>, real-time (auto-run) atau manual (tombol Run)"
+- ↔️ Splitter resizable,Batas antara panel editor & preview bisa digeser (mouse & touch)
+- 📁 Upload file,Upload atau drag & drop file .html / .css / .js dari laptop
+- 💾 Save otomatis,"Kode tersimpan ke localStorage, aman dari refresh/tutup tab"
+- ⬇️ Download per file,"Unduh index.html, style.css, atau script.js secara terpisah"
+- ⚙️ Pengaturan,Ganti tema (Light/Dark) dan ukuran tab (2/4/8 spasi) lewat menu
+- 📱 Responsif,Layout otomatis menjadi atas/bawah di layar kecil
 
 ## 🚀 Cara Menjalankan
 
